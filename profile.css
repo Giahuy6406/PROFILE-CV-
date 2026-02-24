@@ -1,0 +1,85 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    
+    border: 2px, solid, black;
+    width: 70%;
+    height: 95%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.noidung{
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.menubar button{
+    margin:5px;
+    padding: 5px 10px;
+}
+
+.menubar button:hover{
+    background-color: aqua;
+    color: red;
+}
+
+.menubar{
+    border: 2px solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    width:20%;
+}
+
+.in4{
+    height: 20%;
+    border: 2px solid blue;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+}
+
+.pic{
+    width: 120px;
+    height: auto;
+    object-fit: cover;
+    
+    margin-right: 20px;
+    border: 2px solid green;
+}
+
+.text{
+    text-align: left;
+}
+.main{
+    flex: 1;
+    border: 2px solid pink;
+    overflow: hidden;
+    
+}
+
+
+.wrapper{
+    height: 300%;
+    transition: transform 0.4s ease;
+    
+}
+.section{
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
